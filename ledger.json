@@ -1,0 +1,38 @@
+[
+    {
+        "timestamp": 1771410453.0051858,
+        "data": {
+            "claim_id": 1,
+            "decision": "REVIEW",
+            "explanation": [
+                "Claim amount is close to coverage limit and requires manual review"
+            ]
+        },
+        "previous_hash": "0",
+        "hash": "e720d338ebb30ac54446e7ec0dfcfa6ecd75965bc89c8b3d061fc4833193a29c"
+    },
+    {
+        "timestamp": 1771410453.0072405,
+        "data": {
+            "claim_id": 2,
+            "decision": "REVIEW",
+            "explanation": [
+                "Claim amount is close to coverage limit and requires manual review"
+            ]
+        },
+        "previous_hash": "e720d338ebb30ac54446e7ec0dfcfa6ecd75965bc89c8b3d061fc4833193a29c",
+        "hash": "258bd4ac56d9536bbf9a0e49415f60f508cea9b59d68c3c6ed622f937861e5dc"
+    },
+    {
+        "timestamp": 1771410453.0080075,
+        "data": {
+            "claim_id": 3,
+            "decision": "REJECTED",
+            "explanation": [
+                "Policy is inactive"
+            ]
+        },
+        "previous_hash": "258bd4ac56d9536bbf9a0e49415f60f508cea9b59d68c3c6ed622f937861e5dc",
+        "hash": "6ef258f97e0f2dc964194342b12b65ef2132ac87f9e999be6cbdebee0eacf43d"
+    }
+]
